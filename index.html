@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rebecca Riggs | AI Product Leader</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* ========================================
+           PORTFOLIO SITE
+           To update: edit the PROJECTS array below
+           ======================================== */
+
+        :root {
+            --bg: #FAFBFC;
+            --text: #111111;
+            --muted: #6B7280;
+            --accent: #1A1A1A;
+            --teal: #0D7377;
+            --teal-light: #E6F4F4;
+            --teal-hover: #0A5C5F;
+            --card-bg: #FFFFFF;
+            --card-border: #E2E8F0;
+            --divider: #E2E8F0;
+            --tag-shipped: #0D7377;
+            --tag-strategy: #4A5568;
+            --tag-prototype: #718096;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ---- HERO BAND ---- */
+        .hero-band {
+            background: #0D7377;
+            border-bottom: none;
+            padding: 28px 0 24px;
+            margin-bottom: 0;
+        }
+
+        .hero-band .hero-inner {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .hero-band h1 {
+            font-size: 44px;
+            font-weight: 600;
+            letter-spacing: -1.5px;
+            margin-bottom: 6px;
+            line-height: 1.1;
+            color: #FFFFFF;
+        }
+
+        .hero-band .title-line {
+            font-size: 18px;
+            font-weight: 400;
+            color: rgba(255,255,255,0.75);
+            margin-bottom: 6px;
+            letter-spacing: -0.2px;
+        }
+
+        .hero-band .credentials {
+            font-size: 13px;
+            color: rgba(255,255,255,0.55);
+            margin-bottom: 28px;
+            letter-spacing: 0.2px;
+        }
+
+        .hero-band .positioning {
+            font-size: 22px;
+            line-height: 1.5;
+            color: rgba(255,255,255,0.95);
+            max-width: 680px;
+            font-weight: 300;
+            letter-spacing: -0.3px;
+        }
+
+        .hero-band .positioning .highlight {
+            background: none;
+            color: #FFFFFF;
+            font-weight: 500;
+            padding: 0;
+        }
+
+        .hero-band .contact-row {
+            display: flex;
+            gap: 24px;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .hero-band .contact-row a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 2px;
+            transition: all 0.2s;
+        }
+
+        .hero-band .contact-row a:hover {
+            color: #FFFFFF;
+            border-bottom-color: rgba(255,255,255,0.7);
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 24px 40px 36px;
+        }
+
+        /* ---- OPENER (hidden, replaced by hero band) ---- */
+        .opener {
+            display: none;
+        }
+
+        .opener .title-line {
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--teal);
+            margin-bottom: 8px;
+            letter-spacing: -0.2px;
+        }
+
+        .opener .credentials {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 28px;
+            letter-spacing: 0.2px;
+        }
+
+        .opener .positioning {
+            font-size: 19px;
+            line-height: 1.75;
+            color: var(--text);
+            max-width: 820px;
+            font-weight: 400;
+        }
+
+        .opener .positioning .highlight {
+            background: linear-gradient(to top, rgba(13,115,119,0.12) 35%, transparent 35%);
+            padding: 0 3px;
+        }
+
+        .contact-row {
+            display: flex;
+            gap: 24px;
+            margin-top: 28px;
+            font-size: 13px;
+            letter-spacing: 0.3px;
+        }
+
+        .contact-row a {
+            color: var(--teal);
+            text-decoration: none;
+            padding-bottom: 2px;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .contact-row a:hover {
+            color: var(--teal-hover);
+            border-bottom-color: var(--teal-hover);
+        }
+
+        /* ---- SECTION HEADERS ---- */
+        .section-label {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--teal);
+            margin-bottom: 32px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--divider);
+        }
+
+        /* ---- PROJECT CARDS ---- */
+        .projects {
+            margin-bottom: 24px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-left: 3px solid transparent;
+            border-radius: 8px;
+            padding: 16px 20px;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            transition: all 0.25s ease;
+        }
+
+        .project-card:hover {
+            border-color: var(--card-border);
+            border-left-color: var(--teal);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+            transform: translateY(-1px);
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .card-title {
+            font-size: 17px;
+            font-weight: 600;
+            letter-spacing: -0.3px;
+        }
+
+        .card-tag {
+            font-size: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            padding: 3px 10px;
+            border-radius: 3px;
+            color: white;
+            flex-shrink: 0;
+            margin-left: 16px;
+        }
+
+        .tag-shipped { background: var(--teal); }
+        .tag-strategy { background: #4A5568; }
+        .tag-prototype { background: #718096; }
+        .tag-mvp { background: #7C6DE8; }
+        .tag-personal-build { background: #C2410C; }
+
+        /* card border accent by tag */
+        .card-border-shipped { border-left-color: var(--teal) !important; }
+        .card-border-strategy { border-left-color: #4A5568 !important; }
+        .card-border-mvp { border-left-color: #7C6DE8 !important; }
+        .card-border-personal-build { border-left-color: #C2410C !important; }
+
+        .card-hook {
+            font-size: 15px;
+            color: var(--accent);
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .card-metric {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .card-arrow {
+            font-size: 13px;
+            color: var(--teal);
+            margin-top: 10px;
+            transition: color 0.2s;
+            letter-spacing: 0.3px;
+        }
+
+        .project-card:hover .card-arrow {
+            color: var(--teal-hover);
+        }
+
+        /* ---- POINT OF VIEW ---- */
+        .pov {
+            margin-bottom: 24px;
+        }
+
+        .pov-text {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text);
+            max-width: 820px;
+        }
+
+        /* ---- FOOTER ---- */
+        .footer {
+            padding-top: 40px;
+            border-top: 1px solid var(--divider);
+            font-size: 13px;
+            color: var(--muted);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        .footer a {
+            color: var(--teal);
+            text-decoration: none;
+            padding-bottom: 2px;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .footer a:hover {
+            color: var(--teal-hover);
+            border-bottom-color: var(--teal-hover);
+        }
+
+        .footer-name {
+            color: var(--muted);
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        /* ---- RESPONSIVE ---- */
+        @media (max-width: 600px) {
+            .container {
+                padding: 60px 20px 48px;
+            }
+            .opener h1 {
+                font-size: 28px;
+            }
+            .opener .positioning {
+                font-size: 15px;
+            }
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+            .project-card {
+                padding: 20px 22px;
+            }
+            .card-top {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+            .card-tag {
+                margin-left: 0;
+            }
+            .footer {
+                flex-direction: column;
+                gap: 12px;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="app"></div>
+
+<script>
+/* =====================================================================
+   EDIT YOUR PORTFOLIO HERE
+
+   To add a new project: copy one of the objects below, paste it at
+   the position you want, and change the values. Save and refresh.
+
+   Fields:
+     title    — Project name
+     hook     — One sentence: what is it and why does it matter
+     metric   — The key number or outcome (keep it short)
+     tag      — "Shipped" or "Strategy" or "Prototype"
+     link     — URL to full write-up (Notion, PDF, etc.) or "" for no link
+   ===================================================================== */
+
+const PROJECTS = [
+    {
+        title: "Purple AI, SentinelOne",
+        hook: "SentinelOne's first LLM platform from prototype to GA. Turned natural language into complex threat hunting queries using AI agents and RAG, letting junior analysts hunt threats they couldn't before and senior hunters move faster than ever.",
+        metric: "$2M signed at GA, $5M first-quarter revenue. Led 3 engineering teams.",
+        tag: "Shipped",
+        link: "https://www.sentinelone.com/platform/purple"
+    },
+    {
+        title: "Project Lumina, Disney Parks Agentic Discovery",
+        hook: "An AI concierge that turns Disney+ streaming behavior into personalized park experiences, closing the gap between the screen and the gate.",
+        metric: "End-to-end prototype with business ontology, guest telemetry mapping, and safety evaluation framework.",
+        tag: "Personal Build",
+        tag2: "Strategy",
+        link: "https://fog-gray-85c.notion.site/Project-Lumina-Where-streaming-becomes-memory-Agentic-Strategy-76bd1e61f5f54284b48d62588380a4e8"
+    },
+    {
+        title: "AI Clinical Intelligence Agent, Major Healthcare Payer",
+        hook: "Designed an AI agent that synthesizes claims data and clinical notes into a pre-visit brief for primary care providers, surfacing care gaps, medication risks, and social determinants of health before the patient walks in. Built around a core design principle: AI informs the visit but doesn't conduct it. Every action requires a provider tap.",
+        metric: "Working prototype with phased rollout strategy, risk framework (HIPAA, clinical safety, FDA), and earned-autonomy model from pilot to full scale.",
+        tag: "Personal Build",
+        tag2: "Strategy",
+        link: "https://www.notion.so/AI-Clinical-Intelligence-Agent-327952b815c2807b8073cd4274274987"
+    },
+    {
+        title: "Observability Platform, SentinelOne",
+        hook: "Net-new observability business from 0-to-1 including distributed tracing, OpenTelemetry ingest, and ML anomaly detection.",
+        metric: "$10M in retained customer contracts over 2 years.",
+        tag: "Shipped",
+        link: "https://www.sentinelone.com/cybersecurity-101/cybersecurity/security-observability/"
+    },
+    {
+        title: "AI Event Storyboarding, Gen AI Accelerator",
+        hook: "Led a 0-to-MVP AI product that generates visual storyboards and video previews of events before they happen, reducing last-minute changes and improving client alignment.",
+        metric: "Selected as 1 of 7 projects (out of 28). Led 15-person distributed team across 5 global locations.",
+        tag: "MVP",
+        link: "https://www.notion.so/Vibe-Trail-Transforming-Abstract-Ideas-into-Concrete-Visuals-327952b815c2803bb752e032b6fa236c"
+    },
+    {
+        title: "AI Content Safety, Major Broadcast Network",
+        hook: "Designed an AI-powered video monitoring system to review broadcast content and flag safety or compliance issues before distribution, reducing manual review burden across a high-volume content pipeline.",
+        metric: "Interview-stage strategy project for a top-4 U.S. broadcast network.",
+        tag: "Personal Build",
+        tag2: "Strategy",
+        link: "https://www.notion.so/AI-Content-Safety-Smart-Audit-System-for-a-Major-Broadcast-Network-327952b815c28031b9bacf4972007ebb"
+    },
+    {
+        title: "Applied Intelligence, New Relic",
+        hook: "Led product for New Relic's ML-powered anomaly detection and intelligent alerting platform, reducing alert noise and surfacing real incidents before SREs noticed them.",
+        metric: "Smart alerting across thousands of enterprise customers. Correlated anomalies across metrics, logs, and traces using ML to cut alert fatigue.",
+        tag: "Shipped",
+        link: "https://newrelic.com/platform/applied-intelligence"
+    },
+    {
+        title: "AI Games Platform, Correlation One",
+        hook: "Built a data science competition platform from the ground up. Games-based AI coding competitions connecting top ML talent with enterprise clients like Citadel.",
+        metric: "1,200+ ML programmers, 7 top universities, 15 competitions across 3 seasons.",
+        tag: "Shipped",
+        link: "https://terminal.c1games.com/"
+    }
+];
+
+/* =====================================================================
+   EDIT YOUR INFO HERE
+   ===================================================================== */
+
+const PROFILE = {
+    name: "Rebecca Riggs",
+    title: "Principal AI Product Manager",
+    credentials: "10+ years product leadership, AI/ML focus  ·  Georgia Tech MBA  ·  Carnegie Mellon MS  ·  BS Mechanical Eng",
+    hook: `I've been chasing the same question my whole career: how can emerging technology quietly give people something better than what they thought to ask for?`,
+    positioning: `I've been chasing the same question my whole career: <span class="highlight">how can emerging technology make a person's experience feel effortless?</span> It's why I studied Entertainment Technology at Carnegie Mellon, and it's why an early internship at Disney Parks, where I was part of the team bridging the online portal to RFID MagicBands, stitching together the digital and physical guest ecosystem that became MyMagic+, planted a seed I've been building on ever since.
+            <br><br>
+            Since then, I've spent 10 years shipping customer, data, and AI products that turn complex technology into real revenue, from enterprise LLM platforms to observability systems leveraging ML to data science competition engines. I'm a mechanical engineer who became a software product leader, with a business degree that taught me how to make real things generate real money. I imagine the impossible, then build the possible, and try to make it feel effortless to the people who use it.`,
+    email: "rebeccariggs789@gmail.com",
+    linkedin: "https://www.linkedin.com/in/rebeccariggs789/"
+};
+
+const ORIGIN = `Design engineer at Bosch, where I designed dishwasher components from material sourcing through quality control, tooling, and production. The production line was on the first floor and our engineering team was on the second, so I learned what it means to ship something real: you design it, you source it, you test it, and you watch it get built. Then a theme park engineer, working on ride systems at Universal and SeaWorld and the early MyMagic+ ecosystem at Disney. Then software, where I've spent the last decade shipping AI and data products at startups and enterprises. Each chapter taught me something different. Together they're why I think about products the way I do.`;
+
+const POV = `How do you take agentic AI from prototype to production in environments where the stakes are real, whether that's enterprise security, healthcare, guest experiences, or everyday tools people depend on? How do you govern AI so that when it touches a person's world, the experience feels trustworthy, not risky, and a bad output doesn't become a brand crisis or a safety incident?`;
+
+/* =====================================================================
+   RENDERING — you probably don't need to edit below this line
+   ===================================================================== */
+
+function getTagClass(tag) {
+    const t = tag.toLowerCase();
+    if (t === 'shipped') return 'tag-shipped';
+    if (t === 'strategy') return 'tag-strategy';
+    if (t === 'mvp') return 'tag-mvp';
+    if (t === 'personal build') return 'tag-personal-build';
+    return 'tag-prototype';
+}
+
+function getBorderClass(tag) {
+    const t = tag.toLowerCase();
+    if (t === 'shipped') return 'card-border-shipped';
+    if (t === 'strategy') return 'card-border-strategy';
+    if (t === 'mvp') return 'card-border-mvp';
+    if (t === 'personal build') return 'card-border-personal-build';
+    return '';
+}
+
+function renderCard(project) {
+    const borderClass = getBorderClass(project.tag);
+    const inner = `
+        <div class="card-top">
+            <div class="card-title">${project.title}</div>
+            <div style="display:flex;gap:6px;flex-shrink:0;">
+                <span class="card-tag ${getTagClass(project.tag)}">${project.tag}</span>
+                ${project.tag2 ? `<span class="card-tag ${getTagClass(project.tag2)}">${project.tag2}</span>` : ''}
+            </div>
+        </div>
+        <div class="card-hook">${project.hook}</div>
+        <div class="card-metric">${project.metric}</div>
+        ${project.link ? '<div class="card-arrow">View Project &rarr;</div>' : ''}
+    `;
+
+    if (project.link) {
+        return `<a class="project-card ${borderClass}" href="${project.link}" target="_blank" rel="noopener">${inner}</a>`;
+    }
+    return `<div class="project-card ${borderClass}">${inner}</div>`;
+}
+
+function render() {
+    const app = document.getElementById('app');
+    document.body.insertAdjacentHTML('afterbegin', `
+        <div class="hero-band">
+            <div class="hero-inner">
+                <h1>${PROFILE.name}</h1>
+                <div class="title-line">${PROFILE.title}</div>
+                <div class="credentials">${PROFILE.credentials}</div>
+                <div class="positioning">${PROFILE.hook}</div>
+                <div class="contact-row">
+                    <a href="${PROFILE.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="mailto:${PROFILE.email}">${PROFILE.email}</a>
+                </div>
+            </div>
+        </div>
+    `);
+    app.innerHTML = `
+        <div class="opener"></div>
+
+        <div class="pov">
+            <div class="section-label">What I'm Thinking About</div>
+            <div class="pov-text">${POV}</div>
+        </div>
+
+        <div class="projects">
+            <div class="section-label">Selected Work</div>
+            <div class="project-grid">
+                ${PROJECTS.map(renderCard).join('')}
+            </div>
+        </div>
+
+        <div class="background-section">
+            <div class="section-label">Background</div>
+            <div class="pov-text">${PROFILE.positioning}</div>
+        </div>
+
+        <div class="background-section" style="margin-top: 40px;">
+            <div class="section-label">Writing</div>
+            <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+                <div>
+                    <a href="https://newrelic.com/blog/observability/open-source-browser-monitoring" target="_blank" rel="noopener" style="color: var(--text); text-decoration: none; border-bottom: 1px solid var(--divider); padding-bottom: 1px; transition: all 0.2s ease;" onmouseover="this.style.color='var(--teal)';this.style.borderBottomColor='var(--teal)'" onmouseout="this.style.color='var(--text)';this.style.borderBottomColor='var(--divider)'">Open-Source Browser Monitoring</a>
+                    <span style="margin-left: 10px; font-size: 12px; color: var(--muted);">New Relic Blog &middot; published as Rebecca Rodriguez</span>
+                </div>
+                <div>
+                    <a href="https://newrelic.com/blog/news/apollo-server-plugin" target="_blank" rel="noopener" style="color: var(--text); text-decoration: none; border-bottom: 1px solid var(--divider); padding-bottom: 1px; transition: all 0.2s ease;" onmouseover="this.style.color='var(--teal)';this.style.borderBottomColor='var(--teal)'" onmouseout="this.style.color='var(--text)';this.style.borderBottomColor='var(--divider)'">Apollo Server Plugin</a>
+                    <span style="margin-left: 10px; font-size: 12px; color: var(--muted);">New Relic Blog &middot; published as Rebecca Rodriguez</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-links">
+                <a href="${PROFILE.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:${PROFILE.email}">Email</a>
+            </div>
+            <div class="footer-name">&copy; ${new Date().getFullYear()} Rebecca Riggs</div>
+        </div>
+    `;
+}
+
+render();
+</script>
+
+</body>
+</html>
