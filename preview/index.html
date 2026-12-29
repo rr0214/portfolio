@@ -33,13 +33,12 @@ header .who{display:flex;gap:16px;align-items:center;margin-bottom:20px}
 .who strong{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:40px;font-weight:700;line-height:1.1}
 .who span.sub{color:var(--muted)}
 .contact{margin-bottom:32px}
-.actions{display:flex;gap:10px;align-items:center}
-.hello{background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px;padding:10px 22px}
-.hello:hover{background:#1e3a8a}
-.round{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%}
-.round:hover{border-color:var(--blue);background:var(--tint)}
+.mail{color:var(--blue);font-weight:500;text-decoration:none;padding:6px 0}
+.mail:hover{text-decoration:underline}
+.li{display:flex;padding:8px;border-radius:6px}
+.li:hover{background:var(--tint)}
 .contact a:focus-visible,.contact button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.addr{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:6px;font-size:14px;color:var(--muted)}
+.addr{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:15px;color:var(--muted)}
 .addr button{display:flex;padding:8px;border:0;background:none;cursor:pointer;border-radius:6px}
 .addr button[hidden]{display:none}
 .addr button:hover{background:var(--tint)}
@@ -73,12 +72,9 @@ ul,ol{list-style:none}
     <header>
     <div class="who"><span class="photo" aria-hidden="true">RR</span><p><span class="hi">Hi, I'm</span><strong>Rebecca Riggs</strong></p></div>
     <div class="contact">
-      <div class="actions">
-        <a class="hello" href="mailto:rebeccariggs789@gmail.com">Say hello</a>
-        <a class="round" href="https://www.linkedin.com/in/rebeccariggs789/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg></a>
-      </div>
-      <p class="addr">rebeccariggs789@gmail.com
+      <p class="addr"><a class="mail" href="mailto:rebeccariggs789@gmail.com">rebeccariggs789@gmail.com</a>
         <button type="button" id="copy" aria-label="Copy email address" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg></button>
+        <a class="li" href="https://www.linkedin.com/in/rebeccariggs789/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg></a>
         <span id="copied" role="status"></span></p>
     </div>
     <p class="eyebrow">Principal Product Manager · AI and observability</p>
