@@ -57,8 +57,9 @@ h1{font-family:'Source Serif 4',Georgia,serif;font-size:29px;font-weight:700;lin
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.below{margin:8px 0 36px}
-.name{font-family:'Source Serif 4',Georgia,serif;font-size:30px;line-height:1.1}
+.below{margin:8px 0 28px}
+.title{margin:14px 0 0}
+.name{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:30px;line-height:1.1}
 .bar .contact{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:0}
 .nl{color:var(--text);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
 .nl:hover{color:var(--blue)}
@@ -78,26 +79,20 @@ ul,ol{list-style:none}
 .bd{min-width:0}
 .t{display:block;font-size:17px;font-weight:600}
 .s{display:block;font-size:15px;color:var(--muted)}
-@media(max-width:560px){.below{margin-bottom:26px}.name{font-size:28px}.tags{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:8px}main{padding:24px 16px}h1{font-size:23px}.who strong{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact{margin-bottom:26px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}.photo .ic{width:55%;height:55%}}
+@media(max-width:560px){.below{margin-bottom:22px}.name{font-size:28px}.tags{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:8px}main{padding:24px 16px}h1{font-size:23px}.who strong{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact{margin-bottom:26px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}.photo .ic{width:55%;height:55%}}
 </style>
 </head>
 <body>
 <main>
     <header>
-    <div class="bar">
-      <strong class="name">Rebecca Riggs</strong>
-      <nav class="contact" aria-label="Main">
-        <a class="nl" href="#builds">Builds</a>
-        <a class="nl" href="#about">About</a>
-      </nav>
-    </div>
+    <strong class="name">Rebecca Riggs</strong>
+    <p class="eyebrow title">Principal Product Manager · AI and observability</p>
     <div class="contact below">
         <p class="addr"><a class="mail" href="mailto:rebeccariggs789@gmail.com">rebeccariggs789@gmail.com</a>
         <button type="button" id="copy" aria-label="Copy email address" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg></button>
         <a class="li" href="https://www.linkedin.com/in/rebeccariggs789/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg></a>
         <span id="copied" role="status"></span></p>
     </div>
-    <p class="eyebrow">Principal Product Manager · AI and observability</p>
     <h1>I build AI products you can trust <span class="hl">before they ship.</span></h1>
     <ul class="tags" aria-label="Highlights"><li>11+ years in product</li><li>0 to 1 launches</li><li>Hands-on builder</li><li>AI in production</li></ul>
     <div class="about" id="about">
