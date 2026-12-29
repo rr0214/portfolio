@@ -123,6 +123,10 @@ details .fact{margin-top:8px}
 .think{border-left:3px solid var(--blue);padding-left:14px}
 .jump{display:inline-block;margin-top:16px;font-weight:600;color:var(--blue)}.lead{margin:0 0 12px;color:var(--muted)}
 .card .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+h1{text-wrap:balance}
+.card .fact:has(+.meta){background:var(--tint);border-radius:8px;padding:10px;margin:4px -10px 0}
+#copy:not([hidden]),.li{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+summary{min-height:44px;line-height:44px}.go-link,.jump{min-height:44px;display:inline-flex;align-items:center;gap:4px}
 </style>
 </head>
 <body>
@@ -138,7 +142,7 @@ details .fact{margin-top:8px}
     </div>
     <h1>I build AI products you can trust, <span class="hl">before and after launch.</span></h1>
     <ul class="tags" aria-label="Highlights"><li>11+ years in product</li><li>0 to 1 launches</li><li>Hands-on builder</li><li>AI in production</li></ul>
-    <a class="jump" href="#builds">See three AI builds: the bar, the guardrail and what broke <span aria-hidden="true">↓</span></a>
+    <a class="jump" href="#builds">See what broke in my AI builds <span aria-hidden="true">↓</span></a>
     <div class="about" id="about">
       <h2>About me</h2>
       <p>Over a decade in product, I've taken AI and observability products from zero to one, where there's no playbook. I set the ship bar and hold it. Mechanical engineer by training.</p>
