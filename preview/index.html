@@ -48,6 +48,8 @@ header .who{display:flex;gap:16px;align-items:center;margin-bottom:20px}
 .about p.edu{font-size:14px}
 .hl{color:var(--blue)}
 h1{font-family:'Source Serif 4',Georgia,serif;font-size:29px;font-weight:700;line-height:1.25;letter-spacing:-.5px}
+.tags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:20px}
+.tags li{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--tint);color:var(--blue);border-radius:8px;padding:10px 8px;font-size:14px;font-weight:600;line-height:1.3}
 .about p{font-size:16px;color:var(--muted)}
 .about h2{margin-top:22px}
 .about h2:first-child{margin-top:32px}
@@ -64,7 +66,7 @@ ul,ol{list-style:none}
 .bd{min-width:0}
 .t{display:block;font-size:17px;font-weight:600}
 .s{display:block;font-size:15px;color:var(--muted)}
-@media(max-width:560px){body{padding:8px}main{padding:24px 16px}h1{font-size:23px}.who strong{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact{margin-bottom:26px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}}
+@media(max-width:560px){.tags{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:8px}main{padding:24px 16px}h1{font-size:23px}.who strong{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact{margin-bottom:26px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}}
 </style>
 </head>
 <body>
@@ -78,7 +80,8 @@ ul,ol{list-style:none}
         <span id="copied" role="status"></span></p>
     </div>
     <p class="eyebrow">Principal Product Manager · AI and observability</p>
-    <h1>I build AI products you can trust, and I prove it <span class="hl">before they ship.</span></h1>
+    <h1>I build AI products you can trust <span class="hl">before they ship.</span></h1>
+    <ul class="tags" aria-label="Highlights"><li>11+ years in product</li><li>0 to 1 launches</li><li>Hands-on builder</li><li>AI in production</li></ul>
     <div class="about">
       <h2>About me</h2>
       <p>Over a decade in product, I've taken AI and observability products from zero to one, where there's no playbook. I set the ship bar and hold it. Mechanical engineer by training.</p>
