@@ -27,7 +27,7 @@
 body{font-family:Inter,system-ui,sans-serif;background:#f7f9fc;color:var(--text);line-height:1.55;padding:24px 16px}
 main{max-width:720px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:36px 32px}
 header .who{display:flex;gap:16px;align-items:center;margin-bottom:20px}
-/* Photo: replace the icon span with <img class="photo" src="photo.jpg" alt="Rebecca Riggs"> */
+/* Photo: when ready, add before the name <img class="photo" src="photo.jpg" alt="Rebecca Riggs"> */
 .photo{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--tint);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:600}
 .photo .ic{width:55%;height:55%}
 .hi{display:block;font-size:16px;color:var(--muted)}
@@ -76,7 +76,7 @@ ul,ol{list-style:none}
 <body>
 <main>
     <header>
-    <div class="who"><span class="photo" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><p><span class="hi">Hi, I'm</span><strong>Rebecca Riggs</strong></p></div>
+    <div class="who"><p><span class="hi">Hi, I'm</span><strong>Rebecca Riggs</strong></p></div>
     <div class="contact">
       <p class="addr"><a class="mail" href="mailto:rebeccariggs789@gmail.com">rebeccariggs789@gmail.com</a>
         <button type="button" id="copy" aria-label="Copy email address" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg></button>
