@@ -20,23 +20,26 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231d4ed8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,700&display=swap" rel="stylesheet">
 <style>
 :root{--blue:#1d4ed8;--tint:#eef3fe;--text:#111827;--muted:#4b5563;--line:#d1d5db}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,system-ui,sans-serif;background:#f7f9fc;color:var(--text);line-height:1.55;padding:24px 16px}
 main{max-width:720px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:36px 32px}
-header .who{display:flex;gap:16px;align-items:center;margin-bottom:24px}
+header .who{display:flex;gap:16px;align-items:center;margin-bottom:14px}
 /* Photo: replace the RR span with <img class="photo" src="photo.jpg" alt="Rebecca Riggs"> */
 .photo{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--tint);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:600}
 .who strong{display:block;font-size:19px;font-weight:600}
 .who span.sub{color:var(--muted)}
-.contact{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.contact{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .contact a,.contact button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:500 15px Inter,system-ui,sans-serif;color:var(--blue);background:#fff;text-decoration:none;cursor:pointer}
 .contact button[hidden]{display:none}
 .contact a:hover,.contact button:hover{border-color:var(--blue);background:var(--tint)}
 .contact .ic{width:18px;height:18px}
-h1{font-size:32px;font-weight:600;line-height:1.25;letter-spacing:-.6px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.about p.edu{font-size:14px}
+.hl{color:var(--blue)}
+h1{font-family:'Source Serif 4',Georgia,serif;font-size:42px;font-weight:700;line-height:1.14;letter-spacing:-.5px}
 .about p{font-size:16px;color:var(--muted)}
 .about h2{margin-top:22px}
 .about p+p{margin-top:10px}
@@ -52,23 +55,25 @@ ul,ol{list-style:none}
 .bd{min-width:0}
 .t{display:block;font-size:17px;font-weight:600}
 .s{display:block;font-size:15px;color:var(--muted)}
-@media(max-width:560px){body{padding:8px}main{padding:24px 16px}h1{font-size:26px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}}
+@media(max-width:560px){body{padding:8px}main{padding:24px 16px}h1{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact a,.contact button{padding:7px 10px;font-size:14px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}}
 </style>
 </head>
 <body>
 <main>
     <header>
-    <div class="who"><span class="photo" aria-hidden="true">RR</span><p><strong>Hi, I'm Rebecca Riggs.</strong><span class="sub">Principal Product Manager, AI and observability</span></p></div>
+    <div class="who"><span class="photo" aria-hidden="true">RR</span><p><strong>Hi, I'm Rebecca Riggs.</strong></p></div>
     <div class="contact">
       <a href="mailto:rebeccariggs789@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>rebeccariggs789@gmail.com</a>
       <button type="button" id="copy" hidden>Copy email</button>
       <a href="https://www.linkedin.com/in/rebeccariggs789/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg>LinkedIn</a>
     </div>
-    <h1>I build AI products where being wrong is expensive, and I prove they work before they ship.</h1>
+    <p class="eyebrow">Principal Product Manager · AI and observability</p>
+    <h1>I build AI products where being wrong is expensive, and I prove they work <span class="hl">before they ship.</span></h1>
     <div class="about">
       <h2>About me</h2>
       <p>Over a decade in product, I've taken AI and observability products from zero to one, where there's no playbook. I set the ship bar and hold it. Mechanical engineer by training.</p>
-      <p>Seeking opportunities to build tools that show teams when their AI is wrong, before their customers do.</p>
+      <p>I care about making AI reliable and trustworthy. Seeking product roles in AI platforms, observability software, and agentic systems that act in the physical world.</p>
+      <p class="edu">BS Mechanical Engineering, Union College. MBA, Georgia Tech. MS, Carnegie Mellon.</p>
       <h2>What I'm thinking about</h2>
       <p>Agents can finish with no errors and still be wrong. How do those misses become evals that gate releases and earn autonomy?</p>
     </div>
