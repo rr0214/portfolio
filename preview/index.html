@@ -54,6 +54,14 @@ h1{font-family:'Source Serif 4',Georgia,serif;font-size:29px;font-weight:700;lin
 .meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
 .tag{background:var(--tint);color:var(--blue);border-radius:4px;padding:2px 8px;font-weight:600}
 .row:hover .tag,.row:focus-visible .tag{background:#fff}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:44px}
+.name{font-family:'Source Serif 4',Georgia,serif;font-size:30px;line-height:1.1}
+.bar .contact{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:0}
+.nl{color:var(--text);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
+.nl:hover{color:var(--blue)}
+.short{display:none}
 .about p{font-size:16px;color:var(--muted)}
 .about h2{margin-top:22px}
 .about h2:first-child{margin-top:32px}
@@ -70,23 +78,28 @@ ul,ol{list-style:none}
 .bd{min-width:0}
 .t{display:block;font-size:17px;font-weight:600}
 .s{display:block;font-size:15px;color:var(--muted)}
-@media(max-width:560px){.tags{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:8px}main{padding:24px 16px}h1{font-size:23px}.who strong{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact{margin-bottom:26px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}.photo .ic{width:55%;height:55%}}
+@media(max-width:700px){.long{display:none}.short{display:inline}}
+@media(max-width:560px){.bar{margin-bottom:28px}.name{font-size:28px}.tags{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:8px}main{padding:24px 16px}h1{font-size:23px}.who strong{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact{margin-bottom:26px}.row{gap:10px;padding:14px 12px}.ic{width:20px;height:20px}.photo .ic{width:55%;height:55%}}
 </style>
 </head>
 <body>
 <main>
     <header>
-    <div class="who"><p><span class="hi">Hi, I'm</span><strong>Rebecca Riggs</strong></p></div>
-    <div class="contact">
-      <p class="addr"><a class="mail" href="mailto:rebeccariggs789@gmail.com">rebeccariggs789@gmail.com</a>
+    <div class="bar">
+      <strong class="name">Rebecca Riggs</strong>
+      <nav class="contact" aria-label="Main">
+        <a class="nl" href="#builds">Builds</a>
+        <a class="nl" href="#about">About</a>
+        <span class="addr"><a class="mail" href="mailto:rebeccariggs789@gmail.com"><span class="long">rebeccariggs789@gmail.com</span><span class="short">Email</span></a>
         <button type="button" id="copy" aria-label="Copy email address" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg></button>
         <a class="li" href="https://www.linkedin.com/in/rebeccariggs789/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg></a>
-        <span id="copied" role="status"></span></p>
+        <span id="copied" role="status"></span></span>
+      </nav>
     </div>
     <p class="eyebrow">Principal Product Manager · AI and observability</p>
     <h1>I build AI products you can trust <span class="hl">before they ship.</span></h1>
     <ul class="tags" aria-label="Highlights"><li>11+ years in product</li><li>0 to 1 launches</li><li>Hands-on builder</li><li>AI in production</li></ul>
-    <div class="about">
+    <div class="about" id="about">
       <h2>About me</h2>
       <p>Over a decade in product, I've taken AI and observability products from zero to one, where there's no playbook. I set the ship bar and hold it. Mechanical engineer by training.</p>
       <p>I care about making AI reliable and trustworthy. Seeking product roles in AI platforms, observability software, or agentic systems that act in the physical world.</p>
@@ -95,7 +108,7 @@ ul,ol{list-style:none}
       <p>Agents can finish with no errors and still be wrong. How do those misses become evals that gate releases and earn autonomy?</p>
     </div>
     </header>
-    <section>
+    <section id="builds">
     <h2>Selected builds</h2>
     <ol>
       <li><a class="row" href="https://sdl-console-rr.onrender.com/architecture" target="_blank" rel="noopener"><span class="n">1</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></svg><span class="bd"><span class="t">Self-driving lab control plane</span><span class="s">AI plans an experiment. A scientist stays in charge.</span><span class="meta"><span class="tag">Working build</span><span>Next.js · FastAPI · LangGraph · Phoenix</span></span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
