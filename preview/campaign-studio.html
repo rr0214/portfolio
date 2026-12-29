@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campaign Studio | Rebecca Riggs</title><style>
+:root{--blue:#1d4ed8;--tint:#eef3fe;--text:#111827;--muted:#4b5563;--line:#d1d5db}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:#f7f9fc;color:var(--text);line-height:1.55;padding:24px 16px}
+main{max-width:720px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:36px 32px}
+header .who{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+/* Photo: when ready, add before the name <img class="photo" src="photo.jpg" alt="Rebecca Riggs"> */
+.photo{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--tint);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:600}
+.photo .ic{width:55%;height:55%}
+.hi{display:block;font-size:16px;color:var(--muted)}
+.who strong{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:40px;font-weight:700;line-height:1.1}
+.who span.sub{color:var(--muted)}
+.contact{margin-bottom:32px}
+.mail{color:var(--blue);font-weight:500;text-decoration:none;padding:6px 0}
+.mail:hover{text-decoration:underline}
+.li{display:flex;padding:8px;border-radius:6px}
+.li:hover{background:var(--tint)}
+.contact a:focus-visible,.contact button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.addr{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:15px;color:var(--muted)}
+.addr button{display:flex;padding:8px;border:0;background:none;cursor:pointer;border-radius:6px}
+.addr button[hidden]{display:none}
+.addr button:hover{background:var(--tint)}
+.contact .ic{width:20px;height:20px}
+.addr .ic{width:16px;height:16px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.about p.edu{font-size:13px}
+.hl{color:var(--blue)}
+h1{font-family:'Source Serif 4',Georgia,serif;font-size:29px;font-weight:700;line-height:1.25;letter-spacing:-.5px}
+.tags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:20px}
+.tags li{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--tint);color:var(--blue);border-radius:8px;padding:10px 8px;font-size:14px;font-weight:600;line-height:1.3;white-space:nowrap}
+.meta{display:grid;grid-template-columns:100px 1fr;gap:8px;align-items:baseline;margin-top:16px;font-size:13px;color:var(--muted)}
+.tag{justify-self:start;margin-left:-8px;white-space:nowrap;background:var(--tint);color:var(--blue);border-radius:4px;padding:2px 8px;font-weight:600}
+.row:hover .tag,.row:focus-visible .tag{background:#fff}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.below{margin:8px 0 28px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.title{margin:14px 0 0}
+.name{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:30px;line-height:1.1}
+.bar .contact{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:0}
+.nl{color:var(--text);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
+.nl:hover{color:var(--blue)}
+.card{border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin-top:12px}
+.card .s{margin-bottom:0}
+.sowhat{display:block;margin:16px -12px 0;padding:12px;border-radius:6px;background:var(--tint);font-size:15px}
+.sowhat b{display:block;font-size:15px;color:var(--blue)}
+summary{cursor:pointer;margin-top:16px;color:var(--blue);font-weight:600;font-size:15px;padding:4px 0}
+details p{font-size:15px;margin-top:6px}
+.go-link{display:inline-flex;gap:4px;align-items:center;margin-top:8px;color:var(--blue);font-weight:600;font-size:15px;text-decoration:none;padding:4px 0}
+.go-link .go{margin-left:0}
+.top{display:flex;gap:12px;align-items:center;margin-bottom:4px}
+.shot{display:block;width:calc(100% + 24px);height:auto;border:1px solid var(--line);border-radius:6px;margin:16px -12px 4px}
+.fact{display:grid;grid-template-columns:100px 1fr;gap:8px;align-items:baseline;margin-top:12px;font-size:15px}
+.fact b{color:var(--blue);font-weight:600;font-size:15px}
+.more{display:flex;align-items:center;gap:4px;margin-top:12px;color:var(--blue);font-weight:600;font-size:15px}
+.more .go{margin-left:0}
+.co{border:1px solid var(--line);border-radius:8px;padding:16px 24px 6px;margin-top:12px}
+h3{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.role{display:flex;gap:14px;align-items:center;padding:12px 0;color:inherit;text-decoration:none}
+.co.bare{padding-top:6px}
+.co li+li{border-top:1px solid var(--line)}
+a.role:hover .t{color:var(--blue);text-decoration:underline}
+a.role:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.about p{font-size:15px;color:var(--muted)}
+.about h2{margin-top:32px}
+.about h2:first-child{margin-top:32px}
+.about p+p{margin-top:10px}
+h2{font-size:17px;font-weight:600;margin:32px 0 4px}
+ul,ol{list-style:none}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+.row{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:16px 24px;margin-top:12px;color:inherit;text-decoration:none}
+.row:hover,.row:focus-visible{border-color:var(--blue);background:var(--tint)}
+.row:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600}
+.ic,.go{flex:none;width:24px;height:24px;fill:none;stroke:var(--blue);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.go{width:20px;height:20px;margin-left:auto}
+.bd{min-width:0}
+.t{display:block;font-size:17px;font-weight:600}
+.s{display:block;font-size:15px;color:var(--muted)}
+@media(min-width:561px){.shot[alt^="TicketPilot"]{max-width:360px;margin-left:auto;margin-right:auto}}
+@media(max-width:560px){.below{margin-bottom:22px}.name{font-size:28px}.tags{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:8px}main{padding:24px 16px}h1{font-size:23px}.who strong{font-size:31px}.photo{width:52px;height:52px;font-size:17px}.contact{margin-bottom:26px}.row{gap:10px;padding:14px 16px}.card{padding:16px}.co{padding:14px 16px 4px}.sowhat{margin-left:-8px;margin-right:-8px;padding:10px 8px}.shot{width:calc(100% + 16px);margin-left:-8px;margin-right:-8px}.fact,.meta{grid-template-columns:1fr;gap:2px}.meta{gap:6px}.ic{width:20px;height:20px}.photo .ic{width:55%;height:55%}}
+body{background:#fff}
+main{border:0;border-radius:0}
+h2,.about h2,.about h2:first-child{margin:48px 0 8px}
+.sowhat,.shot{margin-left:0;margin-right:0}
+.sowhat{background:none;padding:0;margin-top:16px}
+.sowhat b,.fact b{color:var(--text)}
+.shot{width:100%;border:0}
+.card{border-color:#e5e7eb}
+.co{border:0;padding:0;margin-top:16px}
+.co.bare{padding-top:0;margin-top:0}
+.tag{background:#f3f4f6;color:var(--text)}
+details .fact{margin-top:8px}
+@media(max-width:560px){main{padding:16px 8px}.sowhat,.shot{margin-left:0;margin-right:0}.shot{width:100%}.co{padding:0}}
+
+.wu{max-width:680px;margin:0 auto;padding:32px 20px 56px;font-size:16px;line-height:1.6}
+.wu h1{font-size:28px;line-height:1.25;margin:18px 0 8px}
+.wu h2{font-size:15px;margin:28px 0 6px;text-align:left;text-transform:none;letter-spacing:0}
+.wu p{margin:0;font-size:16px}
+.wu .links{margin-top:32px;display:flex;gap:20px;flex-wrap:wrap}
+</style></head><body><main class="wu"><a href="index.html">Back to portfolio</a><h1>Campaign Studio</h1><h2>Problem</h2><p>AI writes marketing fast, but it can claim things a brand can’t prove.</p><h2>My bet</h2><p>Showing the evidence behind a claim will make review faster. I haven’t tested this yet.</p><h2>The trade</h2><p>A fixed pipeline is less flexible than a free agent, but easier to test and trust. A failed claim gets one repair, then goes to a person. The confidence score never approves anything.</p><h2>Safety and limits</h2><p>Claims are checked against brand documents, including a test where a document hides an instruction to mislead the AI. This is a demo with a made up brand and no sign in. It is not hardened for real use.</p><h2>Proof</h2><p>Search found 90% of needed facts, up from 70%, across 20 test briefs. Pulling twice as many sources added at most about a tenth of a cent per campaign. Audience comments are simulated.</p><h2>What I learned</h2><p>A higher confidence score did not mean better search. One change raised the score while results got worse.</p><h2>What's next</h2><p>Test with marketing reviewers. Track unsupported claims published (target zero), share sent to a person, and click rate.</p><p class="links"><a href="https://github.com/rr0214/campaign-studio" target="_blank" rel="noopener">View the code</a><a href="index.html">Back to portfolio</a></p></main></body></html>
