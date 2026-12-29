@@ -120,6 +120,7 @@ details .fact{margin-top:8px}
 @media(max-width:560px){.card .fact{grid-template-columns:1fr;gap:2px}}
 .tags{display:flex;flex-wrap:wrap;gap:4px 0}.tags li{background:none;color:var(--muted);padding:0;border-radius:0;justify-content:flex-start}.tags li+li::before{content:"·";padding:0 10px}
 .less{font:inherit;font-weight:600;color:var(--blue);background:none;border:0;padding:12px 0 0;cursor:pointer}
+.think{border-left:3px solid var(--blue);padding-left:14px}
 </style>
 </head>
 <body>
@@ -141,6 +142,10 @@ details .fact{margin-top:8px}
       <p>I care about making AI reliable and trustworthy. Seeking product roles in AI platforms, observability software, or agentic systems that act in the physical world.</p>
       <p class="edu">BS Mechanical Engineering, Union College. MBA, Georgia Tech. MS, Carnegie Mellon.</p>
     </div>
+    <div class="about think">
+      <h2>What I'm thinking about</h2>
+      <p>Agents can finish with no errors and still be wrong. How do those misses become evals that gate releases and earn autonomy?</p>
+    </div>
     <section>
     <h2>Selected experience</h2>
     <div class="co"><h3>SentinelOne</h3><ul><li><a class="role" href="https://www.sentinelone.com/platform/purple" target="_blank" rel="noopener"><span class="bd"><span class="t">Purple AI</span><span class="s">Founding PM of SentinelOne's first LLM product, which lets analysts hunt threats in plain English. I set a 90% test pass rate as the bar for each beta round, and analysts reported about 40% faster hunts.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a class="role" href="https://www.sentinelone.com/cybersecurity-101/cybersecurity/security-observability/" target="_blank" rel="noopener"><span class="bd"><span class="t">Observability platform</span><span class="s">Founding PM. OpenTelemetry ingest and distributed tracing, a new business line from zero to one that helped retain about $10M in customer contracts.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><div class="role"><span class="bd"><span class="t">Data platform for AI SIEM</span><span class="s">Platform PM for the data lake, event search, dashboards, and query language behind SentinelOne’s SIEM. Owned three roadmaps across three engineering leaders. A dashboard SDK let six teams build in parallel.</span></span></div></li></ul></div>
@@ -154,10 +159,6 @@ details .fact{margin-top:8px}
       <li><div class="card"><span class="top"><span class="n">3</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10V6zM9 12l2 2 4-4"/></svg><span class="t">Campaign Studio</span></span><span class="s">AI writes campaigns. Every claim gets checked.</span><span class="sowhat"><b>Why it matters</b>Brands can catch unproven claims before customers do.</span><span class="fact"><b>Proof</b><span>Found 90% of needed facts, up from 70% (20 test briefs).</span></span><span class="fact"><b>What it showed</b><span>Better search gives the checker more of the facts it needs.</span></span><span class="meta"><span class="tag">Working build</span><span>OpenAI · ChromaDB · Arize AX · Streamlit</span></span><a class="go-link" href="https://github.com/rr0214/campaign-studio" target="_blank" rel="noopener">View the code <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><details><summary>Read more</summary><div class="wsec"><b>What it does</b><p>Creates campaign videos, captions, and hashtags aimed at clicks, then uses audience comments (simulated) to shape the next one.</p></div><div class="wsec"><b>Problem</b><p>AI writes marketing fast, but it can claim things a brand can’t prove.</p></div><div class="wsec"><b>My bet</b><p>Showing the evidence behind a claim will make review faster. I haven’t tested this yet.</p></div><div class="wsec"><b>The trade</b><p>A fixed pipeline is less flexible than a free agent, but easier to test and trust. A failed claim gets one repair, then goes to a person. The confidence score never approves anything.</p></div><div class="wsec"><b>Safety and limits</b><p>Claims are checked against brand documents, including a test where a document hides an instruction to mislead the AI. This is a demo with a made up brand and no sign in. It is not hardened for real use.</p></div><div class="wsec"><b>What I learned</b><p>A higher confidence score did not mean better search. One change raised the score while results got worse.</p></div><div class="wsec"><b>What's next</b><p>Test with marketing reviewers. Track unsupported claims published (target zero), share sent to a person, and click rate.</p></div><div class="wsec"><b>Cost</b><p>Pulling twice as many sources added at most about a tenth of a cent per campaign.</p></div><button type="button" class="less">Show less</button></details></div></li>
     </ol>
     </section>
-    <div class="about">
-      <h2>What I'm thinking about</h2>
-      <p>Agents can finish with no errors and still be wrong. How do those misses become evals that gate releases and earn autonomy?</p>
-    </div>
     </header>
     <section>
     <h2>Also built</h2>
