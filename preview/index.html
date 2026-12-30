@@ -129,6 +129,30 @@ h1{text-wrap:balance}
 summary{min-height:44px;line-height:44px}.go-link,.jump{min-height:44px;display:inline-flex;align-items:center;gap:4px}
 
 @media(max-width:560px){.card .fact{grid-template-columns:96px 1fr;gap:10px}}
+@media(min-width:760px){
+main{max-width:1120px;padding:40px 40px}
+#exp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;align-items:start}
+#exp>h2{grid-column:1/-1}#exp>.co:first-of-type{grid-row:span 2}
+#writing ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}#writing li{border:0}
+.about p,.lead{max-width:68ch}
+#also .co li{max-width:760px}
+.card{max-width:720px}
+}
+@media(min-width:1000px){
+h1{font-size:40px}
+.intro{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);column-gap:48px;align-items:start}
+.about.think{margin-top:48px}.about.think h2{margin-top:0}
+#builds>ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px}
+#builds>ol>li{display:grid;grid-row:span 11;grid-template-rows:subgrid;row-gap:0}
+#builds .card{display:grid;grid-row:span 11;grid-template-rows:subgrid;row-gap:0;max-width:none;padding:20px}
+#builds .card>*{min-width:0;align-self:start}
+#builds .card>.broke{align-self:stretch}
+#builds .card>.shot,#builds .card>picture{grid-row:11;margin-top:8px}
+#builds .card .fact{grid-template-columns:1fr;gap:2px}
+#builds .card .broke{margin-left:-10px;margin-right:-10px}
+#builds>ol:has(details[open]),#builds>ol:has(details[open])>li,#builds>ol:has(details[open]) .card{display:block}
+#builds>ol:has(details[open]) .card{max-width:760px;margin-left:auto;margin-right:auto}
+}
 </style>
 </head>
 <body>
@@ -145,6 +169,7 @@ summary{min-height:44px;line-height:44px}.go-link,.jump{min-height:44px;display:
     <h1>I build AI products you can trust, <span class="hl">before and after launch.</span></h1>
     <ul class="tags" aria-label="Highlights"><li>11+ years in product</li><li>0 to 1 launches</li><li>Hands-on builder</li><li>AI in production</li></ul>
     <a class="jump" href="#builds">See how my AI builds handle failure <span aria-hidden="true">↓</span></a>
+    <div class="intro">
     <div class="about" id="about">
       <h2>About me</h2>
       <p>Over a decade in product at startups and large companies, I've taken AI and observability products from zero to one, where there's no playbook. I set the ship bar and hold it. Mechanical engineer by training.</p>
@@ -155,7 +180,8 @@ summary{min-height:44px;line-height:44px}.go-link,.jump{min-height:44px;display:
       <h2>What I'm thinking about</h2>
       <p>Agents can finish with no errors and still be wrong. How do those misses become evals that gate releases and earn autonomy?</p>
     </div>
-    <section>
+    </div>
+    <section id="exp">
     <h2>Selected experience</h2>
     <div class="co"><h3>SentinelOne</h3><ul><li><a class="role" href="https://www.sentinelone.com/platform/purple" target="_blank" rel="noopener"><span class="bd"><span class="t">Purple AI</span><span class="s">Founding PM of SentinelOne's first LLM product, which lets analysts hunt threats in plain English. I set a 90% test pass rate as the bar for each beta round, and analysts reported about 40% faster hunts.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a class="role" href="https://www.sentinelone.com/cybersecurity-101/cybersecurity/security-observability/" target="_blank" rel="noopener"><span class="bd"><span class="t">Observability platform</span><span class="s">Founding PM. OpenTelemetry ingest and distributed tracing, a new business line from zero to one that helped retain about $10M in customer contracts.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><div class="role"><span class="bd"><span class="t">Data platform for AI SIEM</span><span class="s">Owned three roadmaps across the data lake, search and dashboards behind SentinelOne’s SIEM. Released an SDK that let six teams build in parallel.</span></span></div></li></ul></div>
     <div class="co"><h3>New Relic</h3><ul><li><a class="role" href="https://newrelic.com/platform/applied-intelligence" target="_blank" rel="noopener"><span class="bd"><span class="t">Anomaly detection</span><span class="s">Tuned alerts to balance noise against missed outages, and held off expanding until customers trusted them.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a class="role" href="https://newrelic.com/solutions/opentelemetry" target="_blank" rel="noopener"><span class="bd"><span class="t">Telemetry ingest agents</span><span class="s">PM for ingest agents in a $125M portfolio, including the first OpenTelemetry exporters.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></div>
@@ -171,7 +197,7 @@ summary{min-height:44px;line-height:44px}.go-link,.jump{min-height:44px;display:
     </ol>
     </section>
     </header>
-    <section>
+    <section id="also">
     <h2>Also built</h2>
     <div class="co bare"><ul><li><a class="role" href="https://fog-gray-85c.notion.site/Project-Lumina-Where-streaming-becomes-memory-Agentic-Strategy-76bd1e61f5f54284b48d62588380a4e8" target="_blank" rel="noopener"><span class="bd"><span class="t">Project Lumina</span><span class="s">An AI discovery concept and prototype for theme park guests.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><div class="role"><span class="bd"><span class="t">CareOrbit</span><span class="s">A proof of concept that helps family caregivers turn their notes into clear messages for clinicians.</span></span></div><details><summary>Read more</summary><div class="wsec"><b>Problem</b><p>Family caregivers notice things that matter, but their notes don’t reach clinicians in a form they can act on quickly.</p></div><div class="wsec"><b>What I built</b><p>A proof of concept in n8n that turns caregiver notes into SBAR messages (Situation, Background, Assessment, Recommendation), a format clinicians already use.</p></div><div class="wsec"><b>Safety and limits</b><p>Not a launched product, and not medical advice.</p></div><div class="wsec"><b>What’s next</b><p>Emergency routing and a labeled evaluation set.</p></div><button type="button" class="less">Show less</button></details></li><li><a class="role" href="https://www.notion.so/Vibe-Trail-Transforming-Abstract-Ideas-into-Concrete-Visuals-327952b815c2803bb752e032b6fa236c" target="_blank" rel="noopener"><span class="bd"><span class="t">VibeTrail</span><span class="s">Team project, one of 7 selected from 28. Led a 15 person team across 5 locations building an AI tool that creates storyboards and video previews of events before they happen.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></div>
     </section>
@@ -180,7 +206,7 @@ summary{min-height:44px;line-height:44px}.go-link,.jump{min-height:44px;display:
     <p>I've been chasing the same question my whole career: how can emerging technology make a person's experience feel effortless? It's why I studied Entertainment Technology at Carnegie Mellon. An early internship at Disney Parks, on the team bridging the online portal to RFID MagicBands (part of what became MyMagic+), planted a seed I've been building on ever since.</p>
     <p>I'm a mechanical engineer who became a software product leader, with a business degree. I imagine the impossible, build the possible, and try to make it feel effortless for the people who use it.</p>
     </section>
-    <section>
+    <section id="writing">
     <h2>Writing</h2>
     <div class="co bare"><ul><li><a class="role" href="https://newrelic.com/blog/observability/open-source-browser-monitoring" target="_blank" rel="noopener"><span class="bd"><span class="t">Open-source browser monitoring</span><span class="s">New Relic Blog</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a class="role" href="https://newrelic.com/blog/news/apollo-server-plugin" target="_blank" rel="noopener"><span class="bd"><span class="t">Apollo Server plugin</span><span class="s">New Relic Blog</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></div>
     </section>
@@ -190,5 +216,6 @@ const b=document.getElementById('copy');
 if(navigator.clipboard){b.hidden=false;b.onclick=()=>navigator.clipboard.writeText('rebeccariggs789@gmail.com').then(()=>{const c=document.getElementById('copied');c.textContent='Copied';setTimeout(()=>c.textContent='',2000)})}
 </script>
 <script>document.addEventListener('click',function(e){if(!e.target.classList.contains('less'))return;var d=e.target.closest('details');d.open=false;var s=d.querySelector('summary');s.focus({preventScroll:true});s.scrollIntoView({block:'center'})})</script>
+<script>document.querySelectorAll('#builds details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open&&matchMedia('(min-width:1000px)').matches)d.querySelector('summary').scrollIntoView({block:'start'})})})</script>
 </body>
 </html>
